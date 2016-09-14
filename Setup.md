@@ -1,5 +1,3 @@
-# Setup
-
 # Windows
 These are the setup and contribution instructions for Windows users
 ## Dependencies
