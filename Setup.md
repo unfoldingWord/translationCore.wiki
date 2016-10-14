@@ -20,7 +20,7 @@ Install using whatever settings you would like, as long as you make sure to choo
 These are the setup and contribution instructions for Mac OS users
 ## Dependencies
 **Git**: Download and install [X-Code](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)
-Or to save time, just the necessary [command line tools](http://adcdownload.apple.com/Developer_Tools/Command_Line_Tools_macOS_10.12_for_Xcode_8.1_beta_2/Command_Line_Tools_macOS_10.12_for_Xcode_8.1_beta_2.dmg)
+Or to save time, just the necessary [command line tools](https://developer.apple.com/download/more/)
 
 **Node and NPM**: Download installer from [https://nodejs.org/en/download/](https://nodejs.org/en/download/)
 
