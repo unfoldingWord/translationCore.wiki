@@ -34,3 +34,9 @@ Or to save time, just the necessary [command line tools](https://developer.apple
 1. Run the command `npm run install-apps` to initiate the default tC tools.
 1. Run the command `npm run pull-apps` to update to the latest release of the default tC tools.
 1. Compile and run the project by running `npm start`
+
+## Troubleshooting
+
+Since the above should work, that doesn't mean it always does. 
+
+1. There are many instances where dependencies like electron need to be installed globally to be able to run. You can fix that by running the command `npm install electron -g` if you don't have permissions, you'll need to use sudo on a mac/linux system, `sudo npm install electron -g`.
