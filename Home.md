@@ -6,6 +6,11 @@ Purpose
 ---
 translationCore is an open source platform for checking and managing Bible translation projects. tC provides an extensible interface that enables, among other things, systematic and comprehensive checking of Bible translations against multiple sources and the original languages with just-in-time training modules that provide guidelines and instruction for translators.
 
+Setup
+---
+
+Instructions for installing translationCore are on this page: [Setup](https://github.com/unfoldingWord-dev/translationCore/wiki/Setup)
+
 Usage
 ---
 Currently translationCore supports Bible Translation Projects started with [translationStudio](https://unfoldingword.org/ts/) and uploaded to [Door43](https://git.door43.org/), and with limited support for USFM projects created using other tools.
