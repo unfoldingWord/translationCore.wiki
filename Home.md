@@ -14,14 +14,14 @@ Instructions for installing translationCore are on this page: [Setup](https://gi
 Priorities
 ---
 - Users
- - Reliability
- - Security 
- - Usability
+ * Reliability
+ * Security 
+ * Usability
 - Devs
- - Maintainabilty 
- - Extensibility 
- - Portability 
- - Scalability
+ * Maintainabilty 
+ * Extensibility 
+ * Portability 
+ * Scalability
 
 Usage
 ---
