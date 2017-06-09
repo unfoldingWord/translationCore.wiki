@@ -19,10 +19,10 @@ Priorities
   3. Usability
 
 * Devs
-  4. Maintainabilty 
-  5. Extensibility 
-  6. Portability 
-  7. Scalability
+ 4. Maintainabilty 
+ 5. Extensibility 
+ 6. Portability 
+ 7. Scalability
 
 Usage
 ---
