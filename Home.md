@@ -11,6 +11,18 @@ Setup
 
 Instructions for installing translationCore are on this page: [Setup](https://github.com/unfoldingWord-dev/translationCore/wiki/Setup)
 
+Priorities
+---
+- Users
+ - Reliability
+ - Security 
+ - Usability
+- Devs
+ - Maintainabilty 
+ - Extensibility 
+ - Portability 
+ - Scalability
+
 Usage
 ---
 Currently translationCore supports Bible Translation Projects started with [translationStudio](https://unfoldingword.org/ts/) and uploaded to [Door43](https://git.door43.org/), and with limited support for USFM projects created using other tools.
