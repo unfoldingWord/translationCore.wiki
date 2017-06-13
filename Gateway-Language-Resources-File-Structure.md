@@ -4,10 +4,10 @@
 In the code folder structure `./static/`:
 - resources/
   - bibles/
-    - en-UDB/v9/
-    - en-ULB/v6/
-    - UGNT/v0/
-    - UHB/v0/
+    - udb-en/v9/
+    - ulb-en/v6/
+    - ugnt/v0/
+    - uhb/v0/
   - translationHelps/
     - translationAcademy/v5/
     - translationNotes/v0/
