@@ -19,7 +19,7 @@ In the code folder structure `./static/`:
 ## Bibles
 In the folder structure of the Bible's name `./static/resources/bibles/`:
 - [bible-id]/[v0]/
-  - [book]/
+  - [book-id]/
     - [chapter].json
 
 ## translationNotes `./static/resources/translationHelps/`:
