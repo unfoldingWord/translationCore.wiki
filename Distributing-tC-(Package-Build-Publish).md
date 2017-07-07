@@ -1,0 +1,61 @@
+# Overview
+Distributing an Electron Application such as translationCore via tools, configuration and continuous integration services.
+
+## What this covers
+This covers what it takes to go from running `npm start` to being able to download and install the application.
+This documentation is for tC developers to better understand the process involved.
+
+While these can be complicated steps a single tool partnered with Continuous Integration services can make this much easier to deal with than using separate tools and scripts.
+
+## Steps
+- Package
+- Build/Make
+- Publish/Release
+
+# Tools
+- electron-forge
+
+## Electron-Forge
+https://electronforge.io/
+
+Electron-Forge is used bootstrap templated electron apps including react ready ones to help you get started creating an app, including many best practices such as babel, web-pack, es-linters like air-bnb. What it really offers us is abstracting the complicated Packaging and Building processes so that we don't have to.
+
+### Electron-Forge Configuration
+I've prepared a sample electron app using electron-forge that you can browse to see how simple the configuration can be with no scripts.
+https://github.com/klappy/electron-forge/blob/master/.forge.config.json
+
+The configuration is basic and can be expanded to cover details such as mac/windows specific icons.
+
+Electron-forge only builds for the OS and Architecture it is run on. While that seems limited at first, we choose to run on continuous integration servers that provide the desired OS builds.
+
+The first section, `make_targets`, tells the current OS the desired build target. Windows uses Squirrel that generates nice .exe installers. Darwin/OSX/Mac uses a DMG image for installation and compressed images. For Linux we will use DEB packages since that's Ubuntu uses and its the most common Desktop flavor of Linux.
+
+### Electron-Forge Packaging
+It's as easy as `npm run package` which via package.json scripts is an alias for `electron-forge package`. This runs webpack and takes care of es6/babel type stuff behind the scenes so we don't have to, including copying them to a path that is non-destructive and won't be committed to our codebase since our .gitignore file ignores the `out` folder.
+
+### Electron-Forge Building/Making
+It's as easy as `npm run make` which via package.json scripts is an alias for `electron-forge make`. This runs electron-build behind the scenes with many default configurations and scripts for each OS that abstracts the complications. We can configure this via special sections for each OS.
+
+### Electron-Forge Publishing/Releasing
+We don't use this as we want to let this be done via our continuous integration services.
+
+# Continuous Integration
+Continuous Integration (CI) allows us to use git hooks to run things like automated tests on our code on their servers and run our package/build/publishing automagically via our configurations.
+
+## Continuous Integration Services
+- Travis-CI for Mac/Linux (travis-ci.org)
+- Appveyor for Windows (appveyor.com)
+
+### Travis-CI
+Travis-CI is the standard in Mac/Linux CI services.
+Here is a sample .travis.yml configuration file that can run tests and package/build/publish the sample app.
+https://github.com/klappy/electron-forge/blob/master/.travis.yml
+The comments should explain the configuration file.
+
+### Appveyor
+Appveyor is the standard in Windows CI services.
+Here is a sample appveyor.yml configuration file that can run tests and package/build/publish the sample app.
+https://github.com/klappy/electron-forge/blob/master/appveyor.yml
+The comments should explain the configuration file.
+
+Other areas that are affected by this are automated testing and ...
