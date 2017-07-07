@@ -5,7 +5,7 @@ Distributing an Electron Application such as translationCore via tools, configur
 This covers what it takes to go from running `npm start` to being able to download and install the application.
 This documentation is for tC developers to better understand the process involved.
 
-While these can be complicated steps a single tool partnered with Continuous Integration services can make this much easier to deal with than using separate tools and scripts.
+While these can be complicated steps, a single tool partnered with Continuous Integration services can make this much easier to deal with than using separate tools and scripts.
 
 ## Steps
 - Package
