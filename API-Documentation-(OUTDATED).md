@@ -1,3 +1,5 @@
+# This guide is outdated and needs updated.
+
 ## Overview
 This guide will help you create your own tool/module for translationCore. Although translationCore is tailored for tools/modules made for checking Bible translations, it can support other types of tools/modules as well. The API is general enough for almost any kind of app to be plugged in to the tC system.
 
