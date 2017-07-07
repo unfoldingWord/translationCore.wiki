@@ -8,9 +8,9 @@ This documentation is for tC developers to better understand the process involve
 While these can be complicated steps, a single tool partnered with Continuous Integration services can make this much easier to deal with than using separate tools and scripts.
 
 ## Steps
-- Package
-- Build/Make
-- Publish/Release
+- Package (via electron-forge)
+- Build/Make (via electron-forge)
+- Publish/Release (via continuous integration services)
 
 # Tools
 - electron-forge
