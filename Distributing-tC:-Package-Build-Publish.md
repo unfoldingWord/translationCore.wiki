@@ -23,7 +23,7 @@ Electron-Forge is used bootstrap templated electron apps including react ready o
 
 ### Electron-Forge Configuration
 I've prepared a sample electron app using electron-forge that you can browse to see how simple the configuration can be with no scripts.
-https://github.com/klappy/electron-forge/blob/master/.forge.config.json
+- Sample config: https://github.com/klappy/electron-forge/blob/master/.forge.config.json
 
 The configuration is basic and can be expanded to cover details such as mac/windows specific icons.
 
@@ -50,19 +50,20 @@ Continuous Integration (CI) allows us to use git hooks to run things like automa
 ### Travis-CI
 Travis-CI is the standard in Mac/Linux CI services.
 Here is a sample .travis.yml configuration file that can run tests and package/build/publish the sample app.
-https://github.com/klappy/electron-forge/blob/master/.travis.yml
-The comments should explain the configuration file.
+- Commented sample config: https://github.com/klappy/electron-forge/blob/master/.travis.yml
+- Releases Documentation: https://docs.travis-ci.com/user/deployment/releases/
 
 ### Appveyor
 Appveyor is the standard in Windows CI services.
 Here is a sample appveyor.yml configuration file that can run tests and package/build/publish the sample app.
-https://github.com/klappy/electron-forge/blob/master/appveyor.yml
-The comments should explain the configuration file.
+- Commented sample config: https://github.com/klappy/electron-forge/blob/master/appveyor.yml
+- Releases Documentation: https://www.appveyor.com/docs/deployment/github/
+- Choosing files to release: https://www.appveyor.com/docs/packaging-artifacts/
 
 ## Tag/Version
 Before you make a release, the first step is making sure your tests pass and you have a working version of your app. After you are sure you have your codebase ready for primetime or at least QA testing, you can now create a tag to trigger all of the above automagically. 
 
 The sample script is aliased in the package.json so it can be run as `npm run update-version x.x.x-beta.x`. Basically what it does is updates the version of your app via npm version command and then after committing to your branch, creates a tag that is then pushed up to github to trigger continuous integration services to package/build/deploy for you. Version numbers aren't arbitrary and NPM/Github/Travis/Appveyor all use the same conventions for versioning including namespaces for `major.minor.patch-[alpha/beta].build`.
-https://github.com/klappy/electron-forge/blob/master/scripts/updateVersion.js
+- Sample version update script: https://github.com/klappy/electron-forge/blob/master/scripts/updateVersion.js
 
 Other areas that are affected by this are automated testing and ...
