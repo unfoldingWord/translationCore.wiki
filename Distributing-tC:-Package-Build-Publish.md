@@ -22,14 +22,16 @@ https://electronforge.io/
 Electron-Forge is used bootstrap templated electron apps including react ready ones to help you get started creating an app, including many best practices such as babel, web-pack, es-linters like air-bnb. What it really offers us is abstracting the complicated Packaging and Building processes so that we don't have to.
 
 ### Electron-Forge Configuration
-I've prepared a sample electron app using electron-forge that you can browse to see how simple the configuration can be with no scripts.
+I've prepared a sample electron app using electron-forge that you can browse to see how simple the configuration can be with no scripts. The configuration is basic and can be expanded to cover details such as mac/windows specific icons.
+- Documentation: https://github.com/electron-userland/electron-forge/blob/master/README.md
 - Sample config: https://github.com/klappy/electron-forge/blob/master/.forge.config.json
 
-The configuration is basic and can be expanded to cover details such as mac/windows specific icons.
-
-Electron-forge only builds for the OS and Architecture it is run on. While that seems limited at first, we choose to run on continuous integration servers that provide the desired OS builds.
-
 The first section, `make_targets`, tells the current OS the desired build target. Windows uses Squirrel that generates nice .exe installers. Darwin/OSX/Mac uses a DMG image for installation and compressed images. For Linux we will use DEB packages since that's Ubuntu uses and its the most common Desktop flavor of Linux.
+
+#### OS and Architecture
+Electron-forge only builds for the OS and Architecture it is run on. While that seems limited at first, we choose to run on continuous integration servers that provide the desired OS builds.
+- Windows: https://github.com/electron/windows-installer#usage
+- Mac/OSX/Darwin: https://github.com/mongodb-js/electron-installer-dmg#api
 
 ### Electron-Forge Packaging
 It's as easy as `npm run package` which via package.json scripts is an alias for `electron-forge package`. This runs webpack and takes care of es6/babel type stuff behind the scenes so we don't have to, including copying them to a path that is non-destructive and won't be committed to our codebase since our .gitignore file ignores the `out` folder.
