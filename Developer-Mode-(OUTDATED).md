@@ -1,3 +1,5 @@
+# This is outdated and needs updated
+
 To begin developing tools for translationCore it is recommended that you first enable Developer Mode. To do this click on the settings button on the left side of the screen. Doing so will display the settings box, under the "Developer Mode" change the setting to "Enabled" to enable developer features. Below are the developer tools enabling this mode will provide you with as a translationCore developer.
 
 ## Loading Tools Locally
