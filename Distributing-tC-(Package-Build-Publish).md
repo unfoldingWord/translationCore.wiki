@@ -62,7 +62,7 @@ The comments should explain the configuration file.
 ## Tag/Version
 Before you make a release, the first step is making sure your tests pass and you have a working version of your app. After you are sure you have your codebase ready for primetime or at least QA testing, you can now create a tag to trigger all of the above automagically. 
 
-The sample script is aliased in the package.json so it can be run as `npm run update-version x.x.x-beta.x`. Basically what it does is updates the version of your app via npm version command and then after committing to your branch, creates a tag that is then pushed up to github to trigger continuous integration services to package/build/deploy for you.
+The sample script is aliased in the package.json so it can be run as `npm run update-version x.x.x-beta.x`. Basically what it does is updates the version of your app via npm version command and then after committing to your branch, creates a tag that is then pushed up to github to trigger continuous integration services to package/build/deploy for you. Version numbers aren't arbitrary and NPM/Github/Travis/Appveyor all use the same conventions for versioning including namespaces for `major.minor.patch-[alpha/beta].build`.
 https://github.com/klappy/electron-forge/blob/master/scripts/updateVersion.js
 
 Other areas that are affected by this are automated testing and ...
