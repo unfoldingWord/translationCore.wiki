@@ -36,6 +36,10 @@ Electron-forge only builds for the OS and Architecture it is run on. While that 
 ### Electron-Forge Packaging
 It's as easy as `npm run package` which via package.json scripts is an alias for `electron-forge package`. This runs webpack and takes care of es6/babel type stuff behind the scenes so we don't have to, including copying them to a path that is non-destructive and won't be committed to our codebase since our .gitignore file ignores the `out` folder.
 
+#### Babel
+Electron-Forge is configured to allow babel to happen in production just like it does in development mode with `npm start`. Keep in mind this means all babel plugins and presets are required to be in dependencies and not dev-dependencies in the package.json.
+- Sample package.json: https://github.com/klappy/electron-forge/blob/master/package.json
+
 ### Electron-Forge Building/Making
 It's as easy as `npm run make` which via package.json scripts is an alias for `electron-forge make`. This runs electron-build behind the scenes with many default configurations and scripts for each OS that abstracts the complications. We can configure this via special sections for each OS.
 
