@@ -43,7 +43,10 @@ Electron-Forge is configured to allow babel to happen in production just like it
 #### Node-gyp
 When packaging on your local Windows machine, Node-gyp requires python to be installed and may cause issues when packaging.
 - Documented fix: https://github.com/electron-userland/electron-forge/issues/172
-- Right click on PowerShell and run as Admin: `npm install --global --production windows-build-tools`
+- Right click on PowerShell and run as Admin.
+- Run: `npm install --global --production windows-build-tools`
+- Run: `npm install --global node-gyp`
+- Run: `setx PYTHON "%USERPROFILE%\.windows-build-tools\python27\python.exe"`
 
 ### Electron-Forge Building/Making
 It's as easy as `npm run make` which via package.json scripts is an alias for `electron-forge make`. This runs electron-build behind the scenes with many default configurations and scripts for each OS that abstracts the complications. We can configure this via special sections for each OS.
