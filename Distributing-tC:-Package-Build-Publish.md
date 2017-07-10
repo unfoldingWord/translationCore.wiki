@@ -49,6 +49,7 @@ When packaging on your local Windows machine, Node-gyp requires python to be ins
 - Run: `setx PYTHON "%USERPROFILE%\.windows-build-tools\python27\python.exe"`
 - Ensure to install and use Electron-Forge via PowerShell and not Bash as it thinks the environment is Linux.
 - Ensure to use npm@^5.1.0 as v5 up until that release had a bug in Windows not skipping other OS dependencies.
+- NPM bugfix: https://github.com/npm/npm/pull/17552
 
 ### Electron-Forge Building/Making
 It's as easy as `npm run make` which via package.json scripts is an alias for `electron-forge make`. This runs electron-build behind the scenes with many default configurations and scripts for each OS that abstracts the complications. We can configure this via special sections for each OS.
