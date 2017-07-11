@@ -90,6 +90,13 @@ Here is a sample appveyor.yml configuration file that can run tests and package/
 Testing on CI servers requires a "headless" virtual display since there is no monitor attached to the servers. Tests will fail to run on Linux/Mac but Windows should be fine. 
 - Headless Testing Documentation: https://electron.atom.io/docs/tutorial/testing-on-headless-ci/
 
+### Deploying/Publishing Artifacts
+To Deploy we are using Github personal Access tokens. Before using them they must be encrypted. During encryption, they will only usable for the specified repository. Not updating these values may result in 401 Authentication errors from Github API.
+- Create Github Personal Access Token.
+- Encrypt Access Token with Travis: `Travis encrypt [paste token]`.
+- Replace the api.secure value in Travis config with output after removing line breaks.
+- Set/replace the GH_TOKEN environment variable in the settings of Travis to the same encrypted token.
+
 ## Tag/Version
 Before you make a release, the first step is making sure your tests pass and you have a working version of your app. After you are sure you have your codebase ready for primetime or at least QA testing, you can now create a tag to trigger all of the above automagically. 
 
