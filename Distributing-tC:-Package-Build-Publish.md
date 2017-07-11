@@ -21,6 +21,12 @@ https://electronforge.io/
 
 Electron-Forge is used bootstrap templated electron apps including react ready ones to help you get started creating an app, including many best practices such as babel, web-pack, es-linters like air-bnb. What it really offers us is abstracting the complicated Packaging and Building processes so that we don't have to.
 
+### Electron-Forge Installation
+Before you can use the app, you have to make sure Electron-Forge is installed. There is an alias to make sure we are all using the same version of Electron-Forge, and it installs it globally so you can run the CLI.
+- Delete `node_modules` to be safe and ensure we clean it up.
+- Install Electron-Forge: `npm run install-electron-forge`
+- Install fresh npm dependencies: `npm install`
+
 ### Electron-Forge Configuration
 I've prepared a sample electron app using electron-forge that you can browse to see how simple the configuration can be with no scripts. The configuration is basic and can be expanded to cover details such as mac/windows specific icons.
 - Documentation: https://github.com/electron-userland/electron-forge/blob/master/README.md
