@@ -93,7 +93,7 @@ Testing on CI servers requires a "headless" virtual display since there is no mo
 ### Deploying/Publishing Artifacts
 To Deploy we are using Github personal Access tokens. Before using them they must be encrypted. During encryption, they will only usable for the specified repository. Not updating these values may result in 401 Authentication errors from Github API.
 - Create Github Personal Access Token.
-- Encrypt Access Token with Travis: `Travis encrypt [paste token]`.
+- Encrypt Access Token with Travis: `travis encrypt [paste token]`.
 - Replace the api.secure value in Travis config with output after removing line breaks.
 - Set/replace the GH_TOKEN environment variable in the settings of Travis to the same encrypted token.
 
