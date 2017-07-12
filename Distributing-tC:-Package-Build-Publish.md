@@ -87,7 +87,7 @@ Here is a sample .travis.yml configuration file that can run tests and package/b
 - Releases Documentation: https://docs.travis-ci.com/user/deployment/releases/
 
 #### Travis Builds timing out
-Travis times out by default after not receiving output for 10 minutes. This can be increased by prepending `travis_wait npm run make` before the command that needs to take up to 20 minutes. If you need more time, add a number afterwards, `travis_wait 30 run make`.
+Travis times out by default after not receiving output for 10 minutes. This can be increased by prepending `travis_wait` before the command that needs to take up to 20 minutes. If you need more time, add a number afterwards, `travis_wait 30 npm run make`.
 - Documentation: https://docs.travis-ci.com/user/common-build-problems/#Build-times-out-because-no-output-was-received
 
 ### Appveyor
