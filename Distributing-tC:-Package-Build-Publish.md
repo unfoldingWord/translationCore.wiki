@@ -31,8 +31,15 @@ Before you can use the app, you have to make sure Electron-Forge is installed. T
 I've prepared a sample electron app using electron-forge that you can browse to see how simple the configuration can be with no scripts. The configuration is basic and can be expanded to cover details such as mac/windows specific icons.
 - Documentation: https://github.com/electron-userland/electron-forge/blob/master/README.md
 - Sample config: https://github.com/klappy/electron-forge/blob/master/.forge.config.json
+- Reference config from package.json: https://github.com/klappy/electron-forge/blob/master/package.json
 
 The first section, `make_targets`, tells the current OS the desired build target. Windows uses Squirrel that generates nice .exe installers. Darwin/OSX/Mac uses a DMG image for installation and compressed images. For Linux we will use DEB packages since that's Ubuntu uses and its the most common Desktop flavor of Linux.
+
+#### Electron-Forge Scripts
+Update package.json scripts for package and make. Due to an issue on Linux where current relative path isn't the default, pass the current relative path to avoid it raising an error that path is undefined.
+- Sample package.json: https://github.com/klappy/electron-forge/blob/master/package.json
+- Package script: `electron-forge package ./`
+- Make script: `electron-forge make ./`
 
 #### OS and Architecture
 Electron-forge only builds for the OS and Architecture it is run on. While that seems limited at first, we choose to run on continuous integration servers that provide the desired OS builds.
