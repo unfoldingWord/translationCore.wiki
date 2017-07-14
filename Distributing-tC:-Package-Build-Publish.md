@@ -69,6 +69,7 @@ It's as easy as `npm run make` which via package.json scripts is an alias for `e
 
 #### Windows Make via Squirrel Setting
 After taking the functioning package from Windows, Electron-Forge Makes an installable executable via Squirrel. Squirrel has a path character limitation of 260 characters. The issue is with the nested dependencies of node_modules folder and it gets pretty deep. This breaks the build and the most common way to address this is by using `Asar=true` setting in the package step. This makes a virtual file system that works around the limit. Unless we change many of our file references, our App isn't setup to use the virtual file system. The other approach to try is running `npm dedupe` to flatten the node_modules folder and potentially fix this issue. No successful build has been made for Windows through either method, when it does this will be updated. Dedupe adds considerable amounts of time to the builds both to run dedupe and subsequent package and make steps. Do not do this for Mac builds even if it fixes Windows.
+- TODO, look into this: https://github.com/MarshallOfSound/electron-forge-demo123/blob/master/.appveyor.yml
 
 ### Electron-Forge Publishing/Releasing
 We don't use this as we want to let this be done via our continuous integration services.
