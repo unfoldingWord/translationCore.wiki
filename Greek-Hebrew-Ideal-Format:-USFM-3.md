@@ -48,7 +48,7 @@ BHP,8,010101,abraam,αβρααμ,Ἀβραάμ,110,abraam,Ἀβραάμ,N.,....G
 - Hard to track changes
 ### Example Verse:
 ```xml
-<verse osisID="Matthew.1.1">
+<verse osisID="Matt.1.1">
   <w lemma="βίβλος" strongs="G9760" morph="N./....NFS" >βιβλοσ</w>
   <w lemma="γένεσις" strongs="G10780" morph="N./....GFS" >γενεσεωσ</w>
   <w lemma="Ἰησοῦς" strongs="G24240" morph="N./....GMS" >ι̅υ̅</w>
