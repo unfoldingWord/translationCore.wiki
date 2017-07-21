@@ -12,7 +12,8 @@ While CSV is easier to edit by hand, it will require extra measures to ensure it
 - Needs additional planning that could add months to implementation
 
 ## Case for USFM 3
-If USFM 3 is used to store alignment data in the target text USFM markup, then no extra data is required. It is more difficult to edit by hand. Once implementation is complete editing by hand will no longer be necessary and negate the disadvantage.
+If USFM 3 is used to store alignment data in the target text USFM markup, then no extra data is required. It is more difficult to edit by hand. Once implementation is complete editing by hand will no longer be necessary and 
+http://ubsicap.github.io/usfm/characters/index.html?highlight=srclocnegate the disadvantage.
 ### Pros
 - Use development time from CSV to improve existing USFM support
 - Synchronization is much easier
