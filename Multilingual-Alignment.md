@@ -26,9 +26,9 @@ To fully understand the basis of the proposal, the following problems respective
 ## What the future holds
 Now imagine that tC based all of its checks off of the UGNT. 
 Here are the steps to add any language reference Bible as the Gateway Language for checking.
-1. Base checks off of UGNT.
-2. Align the Gateway Language Reference Bible to the UGNT.
-3. Validate that the checks that are aligned make sense in the Gateway Language to check from.
+1. Base checks off of UGNT using Greek/Strong's number occurrences.
+2. Align the Gateway Language Reference Bible to the UGNT using new tC Alignment Tool.
+3. Perform the checks, to validate the Gateway Language is ready to use as a reference Bible for that Tool.
 4. Translate the Supplemental resources such as notes and articles for the checking tools.
 5. Translate the User Interface Strings.
-6. Package and Release as a Gateway Language Resource Pack.
+6. Package and Release as a Gateway Language Resource Package.
