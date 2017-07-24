@@ -83,7 +83,6 @@ BHP,8,010101,abraam,αβρααμ,Ἀβραάμ,110,abraam,Ἀβραάμ,N.,....G
 ### Example verse:
 ```usfm
 \v 1
-\v 1
 \w βιβλοσ|lemma="βίβλος" strongs="G9760" x-morph="N./....NFS" x-lex="." \w
 \w γενεσεωσ|lemma="γένεσις" strongs="G10780" x-morph="N./....GFS" x-lex="." \w
 \w ι̅υ̅|lemma="Ἰησοῦς" strongs="G24240" x-morph="N./....GMS" x-lex="." \w
