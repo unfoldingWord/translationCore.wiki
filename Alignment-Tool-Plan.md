@@ -54,3 +54,5 @@ TACT/MAP Integration comes after User Interface is developed.
 - [8] Export alignment data once complete to use for other projects.
 - [8] Import alignment data from previous projects.
 
+![asset 108 4x](https://user-images.githubusercontent.com/118073/28467190-151f6eae-6dfd-11e7-91e9-87d26c506331.png)
+![asset 107 4x](https://user-images.githubusercontent.com/118073/28467191-15309d50-6dfd-11e7-9d98-485c96e66461.png)
