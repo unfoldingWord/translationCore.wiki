@@ -1,4 +1,9 @@
 ## File Structure
+This is the current implementation.
+
+## Todo
+- Update to nest each GLRP, Gateway Language Resource Package, by language code.
+- remove language from the name/id of each resource if exists.
 
 ## Folder Structure
 In the code folder structure `./static/`:
