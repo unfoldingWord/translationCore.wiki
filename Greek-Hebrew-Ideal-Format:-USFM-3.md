@@ -83,12 +83,12 @@ BHP,8,010101,abraam,αβρααμ,Ἀβραάμ,110,abraam,Ἀβραάμ,N.,....G
 ### Example verse:
 ```usfm
 \v 1
-\w βιβλοσ|lemma="βίβλος" strongs="G9760" x-morph="N./....NFS" x-lex="." \w
-\w γενεσεωσ|lemma="γένεσις" strongs="G10780" x-morph="N./....GFS" x-lex="." \w
-\w ι̅υ̅|lemma="Ἰησοῦς" strongs="G24240" x-morph="N./....GMS" x-lex="." \w
-\w χ̅υ̅|lemma="Χριστός" strongs="G55470" x-morph="N./....GMS" x-lex="." \w,
-\w υιου|lemma="υἱός" strongs="G52070" x-morph="N./....GMS" x-lex="." \w
-\w δαυειδ|lemma="Δαυείδ" strongs="G11380" x-morph="N./....GMS" x-lex="I" \w,
-\w υιου|lemma="υἱός" strongs="G52070" x-morph="N./....GMS" x-lex="." \w
-\w αβρααμ|lemma="Ἀβραάμ" strongs="G110" x-morph="N./....GMS" x-lex="I" \w.
+\w βιβλοσ|lemma="βίβλος" strongs="G9760:N./....NFS" x-lex="." \w
+\w γενεσεωσ|lemma="γένεσις" strongs="G10780:N./....GFS" x-lex="." \w
+\w ι̅υ̅|lemma="Ἰησοῦς" strongs="G24240:N./....GMS" x-lex="." \w
+\w χ̅υ̅|lemma="Χριστός" strongs="G55470:N./....GMS" x-lex="." \w,
+\w υιου|lemma="υἱός" strongs="G52070:N./....GMS" x-lex="." \w
+\w δαυειδ|lemma="Δαυείδ" strongs="G11380:N./....GMS" x-lex="I" \w,
+\w υιου|lemma="υἱός" strongs="G52070:N./....GMS" x-lex="." \w
+\w αβρααμ|lemma="Ἀβραάμ" strongs="G110:"N./....GMS" x-lex="I" \w.
 ```
