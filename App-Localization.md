@@ -25,7 +25,6 @@ Localizing the app ultimately consists of three things: Extracting UI elements, 
  ## Translate
  - After strings are in a separate repo they can be translated and managed there without ever being in contact with tC
  - Pull request can be made to track changes as well as other git features
- ## Replace
  - Once changes have been made on a version basis they are ready to be imported into tC
 
 ## Replace
