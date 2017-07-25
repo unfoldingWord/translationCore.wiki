@@ -3,7 +3,7 @@ Adding support for a GL means that a user can effective take a language such as 
 
 ## Creating/Translating
 ### UI strings
- - Separate Wiki: (here)[https://github.com/unfoldingWord-dev/translationCore/wiki/App-Localization]
+ - Separate Wiki: [here](https://github.com/unfoldingWord-dev/translationCore/wiki/App-Localization)
 
 ### Content
  - The content is all available in english to be translated. There is currently no tool to guide someone through making those translations to each bit of content. A tool could be used for this in the future to expedite the process. 
@@ -11,8 +11,8 @@ Adding support for a GL means that a user can effective take a language such as 
 ## Importing
  - The tC team will need to create an entry point for developers to import custom GLRP in to the app.
  - The provided folder would have to be structured as below
- 
-(<b>Example English GLRP</b>)[https://github.com/translationCoreApps/GLRP-en]
+
+<b>[Example English GLRP](https://github.com/translationCoreApps/GLRP-en)</b>
 
 ### Format
 ```
