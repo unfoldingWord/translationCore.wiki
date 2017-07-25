@@ -10,7 +10,8 @@ Adding support for a GL means that a user can effective take a language such as 
 
 ## Importing
  - The tC team will need to create an entry point for developers to import custom GLRP in to the app.
- - The provided folder would have to be structured as (such)[https://github.com/unfoldingWord-dev/translationCore/wiki/How-to-Add-Support-For-a-GL#format]: 
+ - The provided folder would have to be structured as below
+ 
 (<b>Example English GLRP</b>)[https://github.com/translationCoreApps/GLRP-en]
 
 ### Format
