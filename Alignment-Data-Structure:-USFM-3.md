@@ -18,6 +18,7 @@ http://ubsicap.github.io/usfm/characters/index.html?highlight=srclocnegate the d
 - Use development time from CSV to improve existing USFM support
 - Synchronization is much easier
 - No extra files to manage and publish
+- Use existing libraries for validation, etc...
 ### Cons
 - USFM markup is more complex
 - USFM is now harder to edit by hand
