@@ -36,6 +36,7 @@ User Interface can be developed concurrently to TACT/MAP Preparation.
 - [5] Create a new blank tool that brings in Scripture Pane and a new area for the rest of the checking area to be used for alignment.
 - [13] Create Initial Layout for UI
 - [5] Evaluate React D&D for creating drag and drop UI.
+  - Example similar to what we could do: https://react.rocks/example/reword
 - [21] Create D&D Interface for aligning words/phrases between source/target.
 - [21] Create Actions/Reducers for storing/retrieving alignment data.
 - [8] Style UI components
