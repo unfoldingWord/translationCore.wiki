@@ -88,7 +88,7 @@ BHP,8,010101,abraam,αβρααμ,Ἀβραάμ,110,abraam,Ἀβραάμ,N.,....G
 \w ι̅υ̅|lemma="Ἰησοῦς" strongs="G24240" x-morph="Gr,,,,,GMS"\w*
 \w χ̅υ̅|lemma="Χριστός" strongs="G55470" x-morph="Gr,,,,,GMS"\w*,
 \w υιου|lemma="υἱός" strongs="G52070" x-morph="Gr,,,,,GMS"\w*
-\w δαυειδ|lemma="Δαυείδ" strongs="G11380" x-morph="Gr,,,,,GMS"\w,*
+\w δαυειδ|lemma="Δαυείδ" strongs="G11380" x-morph="Gr,,,,,GMS"\w*,
 \w υιου|lemma="υἱός" strongs="G52070" x-morph="Gr,,,,,GMS"\w*
 \w αβρααμ|lemma="Ἀβραάμ" strongs="G00110" x-morph="Gr,,,,,GMS"\w*.
 ```
