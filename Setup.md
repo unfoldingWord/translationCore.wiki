@@ -37,7 +37,7 @@ Or to save time, just the necessary [command line tools](https://developer.apple
 
 # Linux
 
-The following scripts worked on a Linux Mint 18.2 release.  They are they are the same as specified in the `.travis.yml` file except that they do not have the headless environment variables specified.
+The following scripts worked on a Linux Mint 18.2 release.  They are the same as specified in the `.travis.yml` file except that they do not have the headless environment variables specified.
 
     curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.4/install.sh | bash
     nvm install node
