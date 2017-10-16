@@ -5,6 +5,15 @@
 - https://docs.google.com/drawings/d/1H5SqAp1RKRKq7bowC1jpRGZrRrHg5RKXEalZAJgqMfU/edit
 ![tc alignment data workflow diagram](https://user-images.githubusercontent.com/118073/31504108-85d5e014-af3f-11e7-8482-63f7c0ad24ee.jpg)
 
+# tC_Resources Importing 
+- Create a script or function that parses data from `USFM 3` to the desired bible resource format used in `tC` (Chapter, Verse, word Objects format)
+
+## Resource Bibles
+- Gateway Langauge Resource Bibles should now have alignment data but not all of them.
+- Importing Resource Bibles needs to maintain alignment data.
+- Store as an array of word objects like Primary Languages like Greek/Hebrew.
+  - See USFM.js changes
+
 # Previous Projects
 - Projects import as regular USFM, whether through tS or tC.
 - Projects store targetLanguage verses as strings.
@@ -42,15 +51,6 @@
   - This allows the alignment to function on the verse text but bypasses the non-verse text.
   - There may be other markers to be treated as footnotes, but not sure which ones are used.
   - Handle footnotes in a way that can be extended in case others arise.
-
-# tC_Resources Importing 
-- Create a script or function that parses data from `USFM 3` to the desired bible resource format used in `tC` (Chapter, Verse, word Objects format)
-
-## Resource Bibles
-- Gateway Langauge Resource Bibles should now have alignment data but not all of them.
-- Importing Resource Bibles needs to maintain alignment data.
-- Store as an array of word objects like Primary Languages like Greek/Hebrew.
-  - See USFM.js changes
 
 # Scripture Pane
 - Primary Bible to be the BHP, the Primary Language.
