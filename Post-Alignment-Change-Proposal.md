@@ -1,10 +1,9 @@
-# Alignment Data Changes
-- In theory, we can separate concerns by continuing to store target language verses as strings.
+# Alignment Data Changes Overview
+- We separate concerns by continuing to store target language verses as strings.
 - The extra data in the aligned USFM 3 project should be persisted in the alignment reducer.
-- Review data to make sure nothing would be lost in the import/export.
+## Alignment Data Flow
 - https://docs.google.com/drawings/d/1H5SqAp1RKRKq7bowC1jpRGZrRrHg5RKXEalZAJgqMfU/edit
 ![tc alignment data workflow diagram](https://user-images.githubusercontent.com/118073/31504108-85d5e014-af3f-11e7-8482-63f7c0ad24ee.jpg)
-
 
 # Previous Projects
 - Projects import as regular USFM, whether through tS or tC.
