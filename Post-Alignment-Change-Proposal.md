@@ -28,9 +28,14 @@
 
 # USFM.js 
 - Current parsing doesn't maintain punctuation, only word objects.
-- Needs to maintain data like footnote markers and footnote text on import/export.
-- Needs to maintain markers like quotes that are inline and have verse text in them.
-
+## Non-Word Markers
+- Bidirectional support for mixing word markers and non-word markers.
+  - Needs to maintain data like footnote markers and footnote text on import/export.
+  - Needs to maintain markers like quotes that are inline and have verse text in them.
+  - Preserve punctuation through support of mixed word markers and text
+  - Support for all USFM markers
+## Tests
+- Add as few test use cases as possible to have good coverage of issues.
 ## Inline Markers such as Footnotes
 - Inline Markers need to be maintained in the target language verse text to ensure they are not lost.
 - Inline Markers need to be filtered dynamically when handled in Alignment tool.
@@ -45,22 +50,20 @@
 ## Resource Bibles
 - Gateway Langauge Resource Bibles should now have alignment data but not all of them.
 - Importing Resource Bibles needs to maintain alignment data.
-- How do we store and load GL Resource Bibles so that the alignment data can be used?
-  - Store as an array of word objects like Primary Languages like Greek/Hebrew.
-  - Store as USFM 3 string and dynamically parse when used like in Scripture Pane?
-    - This deviates too much from how we handle Primary Languages like Greek/Hebrew.
-  - Maintaining alignment data outside of word objects does not seem practical here.
+- Store as an array of word objects like Primary Languages like Greek/Hebrew.
+  - See USFM.js changes
 
 # Scripture Pane
 - Primary Bible to be the BHP, the Primary Language.
 - Highlighting phrases from the tool needs to be the Primary Language.
 - Gracefully handle showing or not showing word details (lexicon information) for non-Greek bibles resources.
-- Proposed workflow:
-  - Render the ULB and BHP based on array of objects
-  - Pass the highlighted/quote BHP word object (word, strongs, occurrence, occurrences) to both BHP and ULB.
-  - Highlight the word object(s) in the BHP that matches the BHP quote.
-  - Highlight the word object(s) in the ULB/others that are aligned to BHP quote.
-  - Languages without alignment data or no aligned matches found will not highlight any words.
+- Add support for non-word marker objects that come from non-word markers.
+## Proposed workflow:
+- Render the ULB and BHP based on array of objects
+- Pass the highlighted/quote BHP word object (word, strongs, occurrence, occurrences) to both BHP and ULB.
+- Highlight the word object(s) in the BHP that matches the BHP quote.
+- Highlight the word object(s) in the ULB/others that are aligned to BHP quote.
+- Languages without alignment data or no aligned matches found will not highlight any words.
 
 # Verse Check
 - Maintaining target language as strings ensures backward compatibility.
@@ -78,6 +81,16 @@
 - Quote needs updated to be the Primary Language word via Strongs number instead of ULB.
 - Check Card needs to display the Primary Language word and Strongs number along with GL.
 - ContextIds in GroupData needs to be based on Strongs and Greek word in Quote.
+- Multiple occurrences of a strongs number in the Greek to be verified how to handle.
+- False positives where strongs number may occur.
+- Scripture Pane Greek highlighting to be done via Strongs number in check and should be present in the contextId, potentially the Greek word as the quote as well.
+- Check Info Card to additionally pass Greek info into it and needs to be designed on how to display.
+- Show greek lexical information in the Check Info card or anywhere else?
+## Other Changes
+- Remove tons of defunct code no longer in use.
+  - Folders: filters/js/scripts/translation_words/utils
+  - Files: loader.js/USFMParse.js
+- Fix linting errors
 
 # Tools GroupData Menu
 - The previous tool checking menu is showing English words from the article.
@@ -122,10 +135,22 @@
 - Remove all code and components related to old modal.
 - SideBar Actions - Update naming conventions for consistency to GroupMenu and fix it.
 
-
-
 # Core Reducers
 - No changes needed from what we can tell.
+
+# Preserving Punctuation
+- There are quite a few places in the code base that join the BHP words into a string.
+- Create a helper for doing this it would be in a single place, and extend it for things other than words/punctuation.
+- resourcesReducer.bibles.targetLanguage[1][1] #=> "Jesus, wept."
+```js
+[
+  { word: 'Jesus', attributes: '...' },
+  { text: ', ' },
+  { word: 'wept', attributes: '...' },
+  { text: '.' },
+  { footnote: 'Here is a foot note that needs to be preserved but not words in the verse.' }
+]
+```
 
 # Alignment Prediction
 - A new tool may need to be created to keep the code maintainable.
@@ -133,109 +158,30 @@
 - Alignment prediction can be included in Verse Check tool to predict selections.
 
 
-
-## Preserving Punctuation
-resourcesReducer.bibles.targetLanguage[1][1] #=> "Jesus, wept."
-```js
-[
-  { word: 'Jesus', attributes: '...' },
-  { text: ', ' },
-  { word: 'wept', attributes: '...' },
-  { text: '.' }
-]
-```
-
-There are quite a few places in the code base that join the BHP words into a string.
-If we were to create a helper for doing this it would be in a single place, and extend it for things other than words/punctuation.
-
-```js
-[
-  { word: 'Jesus' attributes: '...' },
-  { text: 'Christ. Here is the rest of the verse.' },
-  { footnote: 'Here is a foot note that needs to be preserved but not words in the verse.' }
-]
-```
-
-
-
-
-
-## translationWords Tool
-- The tool needs an overhaul to base check off of the Strongs number associated with the check.
-- Quote needs updated to be the Primary Language word via Strongs number instead of ULB.
-- Check Card needs to display the Primary Language word and Strongs number along with GL.
-- ContextIds in GroupData needs to be based on Strongs and Greek word in Quote.
-- Multiple occurrences of a strongs number in the Greek to be verified how to handle.
-- False positives where strongs number may occurr.
-- Scripture Pane Greek highlighting to be done via Strongs number in check and should be present in the contextId, potentially the Greek word as quote as well.
-- Check Info Card to additionally pass Greek info into it and needs design on how to display.
-- Show greek lexical information in the Check Info card or anywhere else?
-
-### Other Changes
-- Remove tons of defunct code no longer in use.
-  - Folders: filters/js/scripts/translation_words/utils
-  - Files: loader.js/USFMParse.js
-- Fix linting errors
-
-
-
-## USFM.js
-- Bidirectional support for mixing word markers and non word markers
-  - Preserve punctuation through support of mixed word markers and text
-  - Support for all usfm markers
-- Add as few test use cases as possible to have good coverage of issues.
-
-## Scripture Pane
-- Add support for non-word marker objects that come from non-word markers.
-
-### Other Changes
-- Exports in index.js to include more than just select functions?
-
-
-
-
-
-- Should be able to export a USFM 3 project with aligned data information
-  - Example: 
-```
+# Exporting USFM 3
+- Should be able to export a USFM 3 project with aligned data information.
+- Create a helper to find word alignments for USFM3 export based on the word order of target language verse.
+- Pivot the data to match that of what USFM 3 library would provide when parsing USFM 3.
+  - Example output: 
+```txt
 \id TIT
 \c 1
 \v 1
-\w the book of|x-bhp-phrase="βίβλος" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*
+\w The book of|x-bhp-phrase="βίβλος" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*
 \w the genealogy of|x-bhp-phrase="γενέσεως" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*
-\w jesus|x-bhp-phrase="ἰησοῦ" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*
-\w christ|x-bhp-phrase="χριστοῦ" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*
+\w Jesus|x-bhp-phrase="ἰησοῦ" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*
+\w Christ|x-bhp-phrase="χριστοῦ" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*,
 \w son of|x-bhp-phrase="υἱοῦ" x-bhp-occurrence="1/2" x-occurrence="1/2" \w*
-\w david|x-bhp-phrase="δαυεὶδ" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*
+\w David|x-bhp-phrase="δαυεὶδ" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*,
 \w son of|x-bhp-phrase="υἱοῦ" x-bhp-occurrence="2/2" x-occurrence="2/2" \w*
-\w abraham.|x-bhp-phrase="ἀβραάμ" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*
+\w abraham|x-bhp-phrase="ἀβραάμ" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*.
 ```
-- Using a helper to find word alignments for USFM3 export based on target bible language strings.
 
-### Note
- - Preserve puncuation
-
-
-
-- Should be able to import a USFM 3 project with aligned data information
-  - Example: 
-```
-\id TIT
-\c 1
-\v 1
-\w the book of|x-bhp-phrase="βίβλος" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*
-\w the genealogy of|x-bhp-phrase="γενέσεως" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*
-\w jesus|x-bhp-phrase="ἰησοῦ" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*
-\w christ|x-bhp-phrase="χριστοῦ" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*
-\w son of|x-bhp-phrase="υἱοῦ" x-bhp-occurrence="1/2" x-occurrence="1/2" \w*
-\w david|x-bhp-phrase="δαυεὶδ" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*
-\w son of|x-bhp-phrase="υἱοῦ" x-bhp-occurrence="2/2" x-occurrence="2/2" \w*
-\w abraham|x-bhp-phrase="ἀβραάμ" x-bhp-occurrence="1/1" x-occurrence="1/1" \w*
-```
-- This project should be able to generate a target bible reserving word alignment data
-  - This is the same data that is being used for exporting
-  - Should look something like
-```
+# Importing USFM 3
+- Should be able to import a USFM 3 project with aligned data information, see above.
+- This project should be able to generate a target bible as strings and alignment data matching app expectations.
+  - The data coming from USFM.js should look something like:
+```json
 {
   "1": {
     "1": [
@@ -291,10 +237,16 @@ If we were to create a helper for doing this it would be in a single place, and 
   }
 }
 ```
-- Ex. ```son of ``` && ```υἱοῦ``` would be topword -> ```υἱοῦ``` bottom -> ```son``` && ```of```
-  - Splitting words would have to update occureneces
-- This project should be able to generate aligned data.
-  - Also includes word alignment index
+## Data Pivot
+- Create a helper if not already created that renders alignment data from the array of objects.
+  - Alignment example for `son of` && `υἱοῦ` would be:
+    - `{ topWords: [{ word: 'υἱοῦ', ... }], bottomWords: [{ word: 'son', ... }], { word: 'of', ... }] }`
+  - Splitting words would have to update occurrence(s) when pivoting.
+    - Ex. even though `son of` occurs twice, `son` occurs twice, but `of` occurs four times.
 
-### Target Language Verse
-- Something like ```verseArray.map((el)=> {return el.word }).join(" ");``` in the target language actions create targetlanguage  bible from usfm
+## Target Language Verse
+- Create a helper if not already created that renders a text string from the array of objects.
+- Target Language Verse would be: 
+  - `The book of the genealogy of Jesus Christ, son of David, son of Abraham.`
+- Something like `verseArray.map((el)=> {return el.word }).join(" ");` in the target language actions create target language bible from USFM.
+- Add support for added object types for punctuation and markers such as footnotes.
