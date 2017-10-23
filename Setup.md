@@ -33,8 +33,8 @@ Or to save time, just the necessary [command line tools](https://developer.apple
 1. Run the command `git clone https://github.com/unfoldingWord-dev/translationCore.git`, or you may clone your own fork.
 1. Change directories to the repository directory and run the command `npm install` to install all required Nodejs modules.
 1. Create a file `Auth.json` in the root folder of the project.
-1. Run the command `npm run install-apps` to initiate the default tC tools.
-1. Run the command `npm run pull-apps` to update to the latest release of the default tC tools.
+5. `npm run load-apps` will check out versioned submodule commit
+6. `npm run update-apps` will pull down the latest submodule commit.
 1. Compile and run the project by running `npm start`
 
 # Linux
@@ -49,7 +49,8 @@ The following scripts worked on a Linux Mint 18.2 release.  They are the same as
     npm i -g npm@5.1.0
     npm install
     npm install -g electron-mocha@4.0.0
-    npm run install-apps
+    npm run load-apps
+    npm run update-apps
 
 
 Then, run `npm test` to see if the tests pass, or run `npm run start` to get the app going.
