@@ -15,7 +15,7 @@ Install using whatever settings you would like, as long as you make sure to choo
 3. Change directories to the repository directory and run the command `npm install` to install all required Nodejs modules.
 4. Create a file `Auth.json` in the root folder of the project.
 5. `npm run load-apps` will check out versioned submodule commit
-6. `npm run update-apps` will pull down the latest submodule commit.  Appveyor and Travis now run load-apps before running tests and building.
+6. `npm run update-apps` will pull down the latest submodule commit.
 6. Compile and run the project by running `npm run start`
 
 # Mac
