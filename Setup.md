@@ -13,10 +13,10 @@ Install using whatever settings you would like, as long as you make sure to choo
 1. Open a Windows Command Prompt wherever you would like to work on translationCore.
 2. Run the command `git clone https://github.com/unfoldingWord-dev/translationCore.git`, or you may clone your own fork.
 3. Change directories to the repository directory and run the command `npm install` to install all required Nodejs modules.
-4. Create a file `Auth.json` in the root folder of the project.
+4. npm run install-electron-forge.
 5. `npm run load-apps` will check out versioned submodule commit
 6. `npm run update-apps` will pull down the latest submodule commit.
-6. Compile and run the project by running `npm run start`
+7. Compile and run the project by running `npm run start`
 
 # Mac
 These are the setup and contribution instructions for Mac OS users
@@ -29,13 +29,13 @@ Or to save time, just the necessary [command line tools](https://developer.apple
 
 ## Project Setup
 
-1. Open a Terminal wherever you would like to work on translationCore.
-1. Run the command `git clone https://github.com/unfoldingWord-dev/translationCore.git`, or you may clone your own fork.
-1. Change directories to the repository directory and run the command `npm install` to install all required Nodejs modules.
-1. Create a file `Auth.json` in the root folder of the project.
-5. `npm run load-apps` will check out versioned submodule commit
-6. `npm run update-apps` will pull down the latest submodule commit.
-1. Compile and run the project by running `npm start`
+1. Open a Terminal wherever you would like to work on `translationCore`.
+2. Run the command `git clone https://github.com/unfoldingWord-dev/translationCore.git`, or you may clone your own fork.
+3. Change directories to the repository directory and run the command `npm install` to install all required Nodejs modules.
+4. npm run install-electron-forge.
+6. `npm run load-apps` will check out versioned submodule commit
+7. `npm run update-apps` will pull down the latest submodule commit.
+8. Compile and run the project by running `npm start`
 
 # Linux
 
