@@ -90,5 +90,5 @@ BHP,8,010101,abraam,αβρααμ,Ἀβραάμ,110,abraam,Ἀβραάμ,N.,....G
 \w υιου|lemma="υἱός" strongs="G52070" x-morph="Gr,N,,,,,,GMS,"\w*
 \w δαυειδ|lemma="Δαυείδ" strongs="G11380" x-morph="Gr,N,,,,,,GMS,I"\w*,
 \w υιου|lemma="υἱός" strongs="G52070" x-morph="Gr,N,,,,,,GMS,"\w*
-\w αβρααμ|lemma="Ἀβραάμ" strongs="G00110" x-morph="Gr,N,,,,,,GMS,I"\w*.
+\w αβρααμ|lemma="Ἀβραάμ" strongs="G00110" x-morph="Gr,N,,,,,,GMS,I" x-tw="rc://*/tw/dict/bible/other/abraham"\w*.
 ```
