@@ -180,7 +180,7 @@
 - Should be able to import a USFM 3 project with aligned data information, see above.
 - This project should be able to generate a target bible as strings and alignment data matching app expectations.
   - The data coming from USFM.js should look something like:
-```json
+```js
 {
   "1": {
     "1": [
