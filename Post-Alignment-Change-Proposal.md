@@ -143,11 +143,11 @@
 - resourcesReducer.bibles.targetLanguage[1][1] #=> "Jesus, wept."
 ```js
 [
-  { type: 'word', text: 'Jesus', attributes: '...' },
+  { tag: 'w', type: 'word', text: 'Jesus', attributes: '...' },
   { type: 'text', text: ', ' },
-  { type: 'word', text: 'wept', attributes: '...' },
+  { tag: 'w', type: 'word', text: 'wept', attributes: '...' },
   { type: 'text', text: '.' },
-  { type: 'footnote', text: 'Here is a foot note that needs to be preserved but not words in the verse.' }
+  { tag: 'f', type: 'footnote', text: 'Here is a foot note that needs to be preserved but not words in the verse.' }
 ]
 ```
 
