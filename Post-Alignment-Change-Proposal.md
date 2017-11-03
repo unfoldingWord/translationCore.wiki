@@ -185,52 +185,72 @@
   "1": {
     "1": [
       {
-        "word": "the book of",
+        "type": "word",
+        "text": "the book of",
         "bhp-phrase": "βίβλος",
         "bhp-occurrence": "1/1",
         "occurrence": "1/1"
       },
       {
-        "word": "the genealogy of",
+        "type": "word",
+        "text": "the genealogy of",
         "bhp-phrase": "γενέσεως",
         "bhp-occurrence": "1/1",
         "occurrence": "1/1"
       },
       {
-        "word": "jesus",
+        "type": "word",
+        "text": "Jesus",
         "bhp-phrase": "ἰησοῦ",
         "bhp-occurrence": "1/1",
         "occurrence": "1/1"
       },
       {
-        "word": "christ",
+        "type": "word",
+        "text": "Christ",
         "bhp-phrase": "χριστοῦ",
         "bhp-occurrence": "1/1",
         "occurrence": "1/1"
       },
       {
-        "word": "son of",
+        "type": "word",
+        "text": "son of",
         "bhp-phrase": "υἱοῦ",
         "bhp-occurrence": "1/2",
         "occurrence": "1/2"
       },
       {
-        "word": "david",
+        "type": "word",
+        "text": "David",
         "bhp-phrase": "δαυεὶδ",
         "bhp-occurrence": "1/1",
         "occurrence": "1/1"
       },
       {
-        "word": "son of",
+        "type": "text",
+        "text": ","
+      },
+      {
+        "type": "word",
+        "text": "son of",
         "bhp-phrase": "υἱοῦ",
         "bhp-occurrence": "2/2",
         "occurrence": "2/2"
       },
       {
-        "word": "abraham",
+        "type": "word",
+        "text": "Abraham",
         "bhp-phrase": "ἀβραάμ",
         "bhp-occurrence": "1/1",
         "occurrence": "1/1"
+      },
+      {
+        "type": "text",
+        "text": "."
+      },
+      {
+        "type": "f",
+        "text": "This is a footnote about this verse, It shouldn't be rendered inline with the text."
       }
     ]
   }
