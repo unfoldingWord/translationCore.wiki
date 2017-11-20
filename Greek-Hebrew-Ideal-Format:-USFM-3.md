@@ -49,14 +49,14 @@ BHP,8,010101,abraam,αβρααμ,Ἀβραάμ,110,abraam,Ἀβραάμ,N.,....G
 ### Example Verse:
 ```xml
 <verse osisID="Matt.1.1">
-  <w lemma="βίβλος" strongs="G9760" morph="N./....NFS" >βιβλοσ</w>
-  <w lemma="γένεσις" strongs="G10780" morph="N./....GFS" >γενεσεωσ</w>
-  <w lemma="Ἰησοῦς" strongs="G24240" morph="N./....GMS" >ι̅υ̅</w>
-  <w lemma="Χριστός" strongs="G55470" morph="N./....GMS" >χ̅υ̅</w>
-  <w lemma="υἱός" strongs="G52070" morph="N./....GMS" >υιου</w>
-  <w lemma="Δαυείδ" strongs="G11380" morph="N./....GMS" >δαυειδ</w>
-  <w lemma="υἱός" strongs="G52070" morph="N./....GMS" >υιου</w>
-  <w lemma="Ἀβραάμ" strongs="G110" morph="N./....GMS" >αβρααμ</w>
+  <w lemma="βίβλος" strong="G9760" morph="N./....NFS" >βιβλοσ</w>
+  <w lemma="γένεσις" strong="G10780" morph="N./....GFS" >γενεσεωσ</w>
+  <w lemma="Ἰησοῦς" strong="G24240" morph="N./....GMS" >ι̅υ̅</w>
+  <w lemma="Χριστός" strong="G55470" morph="N./....GMS" >χ̅υ̅</w>
+  <w lemma="υἱός" strong="G52070" morph="N./....GMS" >υιου</w>
+  <w lemma="Δαυείδ" strong="G11380" morph="N./....GMS" >δαυειδ</w>
+  <w lemma="υἱός" strong="G52070" morph="N./....GMS" >υιου</w>
+  <w lemma="Ἀβραάμ" strong="G110" morph="N./....GMS" >αβρααμ</w>
 </verse>
 ```
 
@@ -83,12 +83,12 @@ BHP,8,010101,abraam,αβρααμ,Ἀβραάμ,110,abraam,Ἀβραάμ,N.,....G
 ### Example verse:
 ```usfm
 \v 1
-\w βιβλοσ|lemma="βίβλος" strongs="G09760" x-morph="Gr,N,,,,,,N,F,S,"\w*
-\w γενεσεωσ|lemma="γένεσις" strongs="G10780" x-morph="Gr,N,,,,,,GFS," \w*
-\w ι̅υ̅|lemma="Ἰησοῦς" strongs="G24240" x-morph="Gr,N,,,,,,GMS,"\w*
-\w χ̅υ̅|lemma="Χριστός" strongs="G55470" x-morph="Gr,N,,,,,,GMS,"\w*,
-\w υιου|lemma="υἱός" strongs="G52070" x-morph="Gr,N,,,,,,GMS,"\w*
-\w δαυειδ|lemma="Δαυείδ" strongs="G11380" x-morph="Gr,N,,,,,,GMS,I"\w*,
-\w υιου|lemma="υἱός" strongs="G52070" x-morph="Gr,N,,,,,,GMS,"\w*
-\w αβρααμ|lemma="Ἀβραάμ" strongs="G00110" x-morph="Gr,N,,,,,,GMS,I" x-tw="rc://*/tw/dict/bible/other/abraham"\w*.
+\w βιβλοσ|lemma="βίβλος" strong="G09760" x-morph="Gr,N,,,,,,N,F,S,"\w*
+\w γενεσεωσ|lemma="γένεσις" strong="G10780" x-morph="Gr,N,,,,,,GFS," \w*
+\w ι̅υ̅|lemma="Ἰησοῦς" strong="G24240" x-morph="Gr,N,,,,,,GMS,"\w*
+\w χ̅υ̅|lemma="Χριστός" strong="G55470" x-morph="Gr,N,,,,,,GMS,"\w*,
+\w υιου|lemma="υἱός" strong="G52070" x-morph="Gr,N,,,,,,GMS,"\w*
+\w δαυειδ|lemma="Δαυείδ" strong="G11380" x-morph="Gr,N,,,,,,GMS,I"\w*,
+\w υιου|lemma="υἱός" strong="G52070" x-morph="Gr,N,,,,,,GMS,"\w*
+\w αβρααμ|lemma="Ἀβραάμ" strong="G00110" x-morph="Gr,N,,,,,,GMS,I" x-tw="rc://*/tw/dict/bible/other/abraham"\w*.
 ```
