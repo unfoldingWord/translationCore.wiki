@@ -1,32 +1,20 @@
-## Current Quarter
+| Current Quarter                                                                          | Next Quarter                                                                                                                         | Fluid                                                                                                     |
+|:-----------------------------------------------------------------------------------------|:-------------------------------------------------------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------------------------|
+| * GL Support ([#3027](https://github.com/unfoldingWord-dev/translationCore/issues/3027)) | * Add support for OT aligning ([#3617](https://github.com/unfoldingWord-dev/translationCore/issues/3617))                            | * tW Part II ([#2010](https://github.com/unfoldingWord-dev/translationCore/issues/2010))                  |
+|                                                                                          | * Invalidated Checks ([#3086](https://github.com/unfoldingWord-dev/translationCore/issues/3086))                                     | * tN Tools ([#2009](https://github.com/unfoldingWord-dev/translationCore/issues/2009))                    |
+|                                                                                          | * Ability to Reimport Existing Project with Updated Text ([#3559](https://github.com/unfoldingWord-dev/translationCore/issues/3559)) | * Blank Checking Tool ([#1776](https://github.com/unfoldingWord-dev/translationCore/issues/1776))         |
+|                                                                                          | * Filter for the side menu ([#1998](https://github.com/unfoldingWord-dev/translationCore/issues/1998))                               | * Integrate Autographa ([#3178](https://github.com/unfoldingWord-dev/translationCore/issues/3178))        |
+|                                                                                          | * Alignment Tool Refinements ([#2255](https://github.com/unfoldingWord-dev/translationCore/issues/2255))                             | * Support for Old Testament ([#1715](https://github.com/unfoldingWord-dev/translationCore/issues/1715))   |
+|                                                                                          | * Alignment Tool: Basic MAP ([#2258](https://github.com/unfoldingWord-dev/translationCore/issues/2258))                              | * Create Tool Based on Search ([#3618](https://github.com/unfoldingWord-dev/translationCore/issues/3618)) |
+|                                                                                          | * Localized User Interface ([#2003](https://github.com/unfoldingWord-dev/translationCore/issues/2003))                               |                                                                                                           |
+|                                                                                          | * Project Level/Multiple Books ([#1991](https://github.com/unfoldingWord-dev/translationCore/issues/1991))                           |                                                                                                           |
+|                                                                                          | * Versification Issues ([#2079](https://github.com/unfoldingWord-dev/translationCore/issues/2079))                                   |                                                                                                           |
+|                                                                                          | * Add support for editing verse not being checked ([#2004](https://github.com/unfoldingWord-dev/translationCore/issues/2004))        |                                                                                                           |
+|                                                                                          | * Search/Search & Replace feature ([#1992](https://github.com/unfoldingWord-dev/translationCore/issues/1992))                        |                                                                                                           |
+|                                                                                          | * Dynamic Content Update ([#3175](https://github.com/unfoldingWord-dev/translationCore/issues/3175))                                 |                                                                                                           |
+|                                                                                          | * Import Local Source Text ([#3179](https://github.com/unfoldingWord-dev/translationCore/issues/3179))                               |                                                                                                           |
+|                                                                                          | * Add support for Complete New Testament ([#1685](https://github.com/unfoldingWord-dev/translationCore/issues/1685))                 |                                                                                                           |
 
-* GL Support ([3027](https://github.com/unfoldingWord-dev/translationCore/issues/3027))
-* Add support for GL source text & tools ([2000](https://github.com/unfoldingWord-dev/translationCore/issues/2000))
-
-## Next Quarter
-
-* Word Alignment: Realign an updated text ([3086](https://github.com/unfoldingWord-dev/translationCore/issues/3086))
-* Ability to Reimport Existing Project with Updated Text ([3559](https://github.com/unfoldingWord-dev/translationCore/issues/3559))
-* Filter for the side menu ([1998](https://github.com/unfoldingWord-dev/translationCore/issues/1998))
-* Alignment Tool ([2255](https://github.com/unfoldingWord-dev/translationCore/issues/2255))
-* Alignment Tool: Basic MAP ([2258](https://github.com/unfoldingWord-dev/translationCore/issues/2258))
-* Localized User Interface ([2003](https://github.com/unfoldingWord-dev/translationCore/issues/2003))
-* Project Level/Multiple Books ([1991](https://github.com/unfoldingWord-dev/translationCore/issues/1991))
-* Versification Issues ([2079](https://github.com/unfoldingWord-dev/translationCore/issues/2079))
-* Add support for editing verse not being checked ([2004](https://github.com/unfoldingWord-dev/translationCore/issues/2004))
-* Search/Search & Replace feature ([1992](https://github.com/unfoldingWord-dev/translationCore/issues/1992))
-* Dynamic Content Update ([3175](https://github.com/unfoldingWord-dev/translationCore/issues/3175))
-* Import Local Source Text ([3179](https://github.com/unfoldingWord-dev/translationCore/issues/3179))
-* Add support for Complete New Testament ([1685](https://github.com/unfoldingWord-dev/translationCore/issues/1685))
-
-## Fluid
-
-* tW Part II ([2010](https://github.com/unfoldingWord-dev/translationCore/issues/2010))
-* tN Tools ([2009](https://github.com/unfoldingWord-dev/translationCore/issues/2009))
-* Blank Checking Tool ([1776](https://github.com/unfoldingWord-dev/translationCore/issues/1776))
-* Integrate Autographa ([3178](https://github.com/unfoldingWord-dev/translationCore/issues/3178))
-* Support for Old Testament ([1715](https://github.com/unfoldingWord-dev/translationCore/issues/1715))
-* Create Tool Based on Search ([3618](https://github.com/unfoldingWord-dev/translationCore/issues/3618))
 
 ## Backlog
 
