@@ -15,21 +15,21 @@
 |                                                                                          | * Import Local Source Text ([#3179](https://github.com/unfoldingWord-dev/translationCore/issues/3179))                               |                                                                                                           |
 |                                                                                          | * Add support for Complete New Testament ([#1685](https://github.com/unfoldingWord-dev/translationCore/issues/1685))                 |                                                                                                           |
 
-
 ## Backlog
 
-* Support Back Translations ([2974](https://github.com/unfoldingWord-dev/translationCore/issues/2974))
-* Support for Checking OBS ([3180](https://github.com/unfoldingWord-dev/translationCore/issues/3180))
-* DFT Comparer ([2972](https://github.com/unfoldingWord-dev/translationCore/issues/2972))
-* Write Liternalness Test for ULB ([2973](https://github.com/unfoldingWord-dev/translationCore/issues/2973))
-* Customizable UI ([1993](https://github.com/unfoldingWord-dev/translationCore/issues/1993))
-* tHelps modal - convert to window? ([1787](https://github.com/unfoldingWord-dev/translationCore/issues/1787))
-* Ability to select and check with multiple tools at once ([2109](https://github.com/unfoldingWord-dev/translationCore/issues/2109))
-* Comment History ([2005](https://github.com/unfoldingWord-dev/translationCore/issues/2005))
-* Revision History for Edits ([105](https://github.com/unfoldingWord-dev/translationCore/issues/105))
-* Checking Rubric tool ([288](https://github.com/unfoldingWord-dev/translationCore/issues/288))
-* Complex Script Support ([3176](https://github.com/unfoldingWord-dev/translationCore/issues/3176))
-* Support for copyrighted Projects ([3177](https://github.com/unfoldingWord-dev/translationCore/issues/3177))
-* translationManager ([3181](https://github.com/unfoldingWord-dev/translationCore/issues/3181))
-* Reports ([3182](https://github.com/unfoldingWord-dev/translationCore/issues/3182))
-* PDF Export ([3183](https://github.com/unfoldingWord-dev/translationCore/issues/3183))
+* tHelps modal - convert to window? ([#1787](https://github.com/unfoldingWord-dev/translationCore/issues/1787))
+* Gateway Language Resource Package (GLRP) - Sideloading GL Resources ([#2000](https://github.com/unfoldingWord-dev/translationCore/issues/2000))
+* Support Back Translations ([#2974](https://github.com/unfoldingWord-dev/translationCore/issues/2974))
+* Support for Checking OBS ([#3180](https://github.com/unfoldingWord-dev/translationCore/issues/3180))
+* DFT Comparer ([#2972](https://github.com/unfoldingWord-dev/translationCore/issues/2972))
+* Write Liternalness Test for ULB ([#2973](https://github.com/unfoldingWord-dev/translationCore/issues/2973))
+* Customizable UI ([#1993](https://github.com/unfoldingWord-dev/translationCore/issues/1993))
+* Ability to select and check with multiple tools at once ([#2109](https://github.com/unfoldingWord-dev/translationCore/issues/2109))
+* Comment History ([#2005](https://github.com/unfoldingWord-dev/translationCore/issues/2005))
+* Revision History for Edits ([#105](https://github.com/unfoldingWord-dev/translationCore/issues/105))
+* Checking Rubric tool ([#288](https://github.com/unfoldingWord-dev/translationCore/issues/288))
+* Complex Script Support ([#3176](https://github.com/unfoldingWord-dev/translationCore/issues/3176))
+* Support for copyrighted Projects ([#3177](https://github.com/unfoldingWord-dev/translationCore/issues/3177))
+* translationManager ([#3181](https://github.com/unfoldingWord-dev/translationCore/issues/3181))
+* Reports ([#3182](https://github.com/unfoldingWord-dev/translationCore/issues/3182))
+* PDF Export ([#3183](https://github.com/unfoldingWord-dev/translationCore/issues/3183))
