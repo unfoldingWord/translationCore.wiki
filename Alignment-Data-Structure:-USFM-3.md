@@ -55,7 +55,7 @@ mat, 1:1, "ἀβραάμ", 1/1, "abraham", 1/1
 ```
 ### Supplemental Data
 ```csv
-book, c:v, source_phrase, strongs, source_morph, source_occurrence, target_phrase, target_occurrence
+book, c:v, source_phrase, strong, source_morph, source_occurrence, target_phrase, target_occurrence
 mat, 1:1, "βίβλος", G9760, "N./....NFS", 1/1, "the book of", 1/1
 mat, 1:1, "γενέσεως", G10780, "N./....GFS", 1/1, "the genealogy of", 1/1
 mat, 1:1, "ἰησοῦ", G24240, "N./....GMS", 1/1, "jesus", 1/1
@@ -85,12 +85,12 @@ mat, 1:1, "ἀβραάμ", G110, "N./....GMS", 1/1, "abraham", 1/1
 ### Supplemental Data
 ```usfm
 \v 1
-\w the book of|x-ugnt-phrase="βίβλος" x-source_occurrence="1/1" strongs="G9760:N./....NFS" x-target-occurrence="1/1" \w*
-\w the genealogy of|x-ugnt-phrase="γενέσεως" x-source_occurrence="1/1" strongs="G10780:N./....GFS" x-target-occurrence="1/1" \w*
-\w jesus|x-ugnt-phrase="ἰησοῦ" x-source_occurrence="1/1" strongs="G24240:N./....GMS" x-target-occurrence="1/1" \w*
-\w christ|x-ugnt-phrase="χριστοῦ" x-source_occurrence="1/1" strongs="G55470:N./....GMS" x-target-occurrence="1/1" \w*
-\w son of|x-ugnt-phrase="υἱοῦ" x-source_occurrence="1/2" strongs="G52070:N./....GMS" x-target-occurrence="1/2" \w*
-\w david|x-ugnt-phrase="δαυεὶδ" x-source_occurrence="1/1" strongs="G11380:N./....GMS" x-target-occurrence="1/1" \w*
-\w son of|x-ugnt-phrase="υἱοῦ" x-source_occurrence="2/2" strongs="G52070:N./....GMS" x-target-occurrence="2/2" \w*
-\w abraham|x-ugnt-phrase="ἀβραάμ" x-source_occurrence="1/1" strongs="G110:N./....GMS" x-target-occurrence="1/1" \w*
+\w the book of|x-ugnt-phrase="βίβλος" x-source_occurrence="1/1" strong="G9760:N./....NFS" x-target-occurrence="1/1" \w*
+\w the genealogy of|x-ugnt-phrase="γενέσεως" x-source_occurrence="1/1" strong="G10780:N./....GFS" x-target-occurrence="1/1" \w*
+\w jesus|x-ugnt-phrase="ἰησοῦ" x-source_occurrence="1/1" strong="G24240:N./....GMS" x-target-occurrence="1/1" \w*
+\w christ|x-ugnt-phrase="χριστοῦ" x-source_occurrence="1/1" strong="G55470:N./....GMS" x-target-occurrence="1/1" \w*
+\w son of|x-ugnt-phrase="υἱοῦ" x-source_occurrence="1/2" strong="G52070:N./....GMS" x-target-occurrence="1/2" \w*
+\w david|x-ugnt-phrase="δαυεὶδ" x-source_occurrence="1/1" strong="G11380:N./....GMS" x-target-occurrence="1/1" \w*
+\w son of|x-ugnt-phrase="υἱοῦ" x-source_occurrence="2/2" strong="G52070:N./....GMS" x-target-occurrence="2/2" \w*
+\w abraham|x-ugnt-phrase="ἀβραάμ" x-source_occurrence="1/1" strong="G110:N./....GMS" x-target-occurrence="1/1" \w*
 ```
