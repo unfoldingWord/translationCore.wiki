@@ -37,6 +37,14 @@ Or to save time, just the necessary [command line tools](https://developer.apple
 7. `npm run update-apps` will pull down the latest submodule commit.
 8. Compile and run the project by running `npm start`
 
+
+## Troubleshooting
+
+Since the above should work, that doesn't mean it always does. 
+
+1. If the command `npm run install-electron-forge` fails, then you may have to do `npm install electron --unsafe-perm=true`.
+
+
 # Linux
 
 The following scripts worked on a Linux Mint 18.2 release.  They are the same as specified in the `.travis.yml` file except that they do not have the headless environment variables specified.
@@ -46,7 +54,7 @@ The following scripts worked on a Linux Mint 18.2 release.  They are the same as
     git clone git@github.com:unfoldingWord-dev/translationCore.git
     cd translationCore
     npm run install-electron-forge
-    npm i -g npm@5.1.0
+    npm i -g npm@5.7.1
     npm install
     npm install -g electron-mocha@4.0.0
     npm run load-apps
@@ -59,4 +67,5 @@ Then, run `npm test` to see if the tests pass, or run `npm run start` to get the
 
 Since the above should work, that doesn't mean it always does. 
 
-1. There are many instances where dependencies like electron need to be installed globally to be able to run. You can fix that by running the command `npm install electron -g` if you don't have permissions, you'll need to use sudo on a mac/linux system, `sudo npm install electron -g`.
+1. If the command `npm run install-electron-forge` fails, then you may have to do `npm install electron --unsafe-perm=true`.
+2. There are many instances where dependencies like electron need to be installed globally to be able to run. You can fix that by running the command `npm install electron -g` if you don't have permissions, you'll need to use sudo on a mac/linux system, `sudo npm install electron -g`.
