@@ -42,7 +42,7 @@ Or to save time, just the necessary [command line tools](https://developer.apple
 
 Since the above should work, that doesn't mean it always does. 
 
-1. If the command `npm run install-electron-forge` fails, then you may have to do `npm install electron --unsafe-perm=true`.
+1. If the command `npm run install-electron-forge` fails, then you may have to first do `npm install electron --unsafe-perm=true`.
 
 
 # Linux
@@ -67,5 +67,5 @@ Then, run `npm test` to see if the tests pass, or run `npm run start` to get the
 
 Since the above should work, that doesn't mean it always does. 
 
-1. If the command `npm run install-electron-forge` fails, then you may have to do `npm install electron --unsafe-perm=true`.
+1. If the command `npm run install-electron-forge` fails, then you may have to first do `npm install electron --unsafe-perm=true`.
 2. There are many instances where dependencies like electron need to be installed globally to be able to run. You can fix that by running the command `npm install electron -g` if you don't have permissions, you'll need to use sudo on a mac/linux system, `sudo npm install electron -g`.
