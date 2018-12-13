@@ -27,3 +27,5 @@ To set up debugging for the main process check out this article https://electron
 6. attach the debugger from within VSC.
 
 below is a demonstration:
+
+![demo](https://user-images.githubusercontent.com/166412/49907050-5f40da00-fe29-11e8-9067-def89076d6a9.gif)
