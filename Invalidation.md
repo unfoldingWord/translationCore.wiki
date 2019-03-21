@@ -10,7 +10,7 @@ Invalidation occurs when a user performs an action that conflicts with previous 
   * In Word Alignment, any aligned word that is changed invalidates that word. (A changed original language word invalidates all words aligned to it. A changed target language word invalidates just that word.)
 * **When a word that is aligned/selected changes in any way (the token changes), even if it technically does not affect the selection.**
   * If a token changes, the word is invalidated. 
-    * Example: If an edit changes `give` to `gives`, the alignment/selection is invalidated. 
+    * Example: If an edit changes `give` to `gives`, the alignment/selection is invalidated. (Rather than `give` remaining selected and `s` not being selected, the whole check is invalidated.)
 * **When words are added in the middle of a selection**
   * In tW or tN, if a word is added in the middle of a selection, it is invalidated. 
     * Example: If the selection `the Lord God` is changed to `the Lord your God` (Note: this would not cause an invalidation in Word Alignment - unless the verse was previously fully aligned, as explained below.)
