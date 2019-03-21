@@ -4,12 +4,15 @@ Invalidation occurs when a user performs an action that conflicts with previous 
 
 # Triggers for invalidation
 
-* Previous work is altered because words are changed. 
-  * In tW or tN, any word change in a selection invalidates the selection (words changed outside of the selection do not invalidate the check)
-    * Example: If `Lord` is changed to `God`. 
+* When words that have been aligned/selected are changed. 
+  * In tW or tN, any change to a word that has been selected invalidates the selection (words changed outside of the selection do not invalidate the check)
+    * Example: If `Lord` is selected and then it is changed to `God`. 
   * In Word Alignment, any aligned word that is changed invalidates that word. (A changed original language word invalidates all words aligned to it. A changed target language word invalidates just that word.)
+* When a word that is aligned/selected changes in any way (the token changes). 
+  * If a token changes, the word is invalidated. 
+    * Example: If an edit changes `give` to `gives`, the alignment/selection is invalidated. 
+* When words are added in the middle of a selection 
+  * In tW or tN, if a word is added in the middle of a selection, it is invalidated. 
+    * Example: If the selection `the Lord God` is changed to `the Lord your God`
 * When a completed check changes to incomplete
   * In Word Alignment, if a verse has been completely aligned and the `Alignment Complete` toggle is on, if a word is then added to a verse, the `Alignment Complete` toggle is switched off and invalidation is triggered. 
-* When a token changes
-  * In Word Alignment, if a token changes, the word is invalidated. 
-    * Example: If an edit changes `give` to `gives`, the word is invalidated. 
