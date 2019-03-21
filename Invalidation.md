@@ -13,6 +13,6 @@ Invalidation occurs when a user performs an action that conflicts with previous 
     * Example: If an edit changes `give` to `gives`, the alignment/selection is invalidated. 
 * When words are added in the middle of a selection 
   * In tW or tN, if a word is added in the middle of a selection, it is invalidated. 
-    * Example: If the selection `the Lord God` is changed to `the Lord your God`
+    * Example: If the selection `the Lord God` is changed to `the Lord your God` (Note: this would not cause an invalidation in Word Alignment - unless the verse was previously fully aligned, as explained below.)
 * When a completed check changes to incomplete
   * In Word Alignment, if a verse has been completely aligned and the `Alignment Complete` toggle is on, if a word is then added to a verse, the `Alignment Complete` toggle is switched off and invalidation is triggered. 
