@@ -20,5 +20,5 @@ Invalidation occurs when a user performs an action that conflicts with previous 
 
 # Removing invalidations
 
-* In tW or tN, a check remains invalidated until a new selection is saved. 
-* In Word Alignment, a verse remains invalidated until the "Alignment Complete" toggle is turned back on. 
+* In tW or tN, a check remains invalidated until a new selection is saved for that check. 
+* In Word Alignment, a verse remains invalidated until the "Alignment Complete" toggle is turned back on for that verse. 
