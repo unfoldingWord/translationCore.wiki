@@ -8,7 +8,7 @@ Invalidation occurs when a user performs an action that conflicts with previous 
   * In tW or tN, any change to a word that has been selected invalidates the selection (words changed outside of the selection do not invalidate the check)
     * Example: If `Lord` is selected and then it is changed to `God`. 
   * In Word Alignment, any aligned word that is changed invalidates that word. (A changed original language word invalidates all words aligned to it. A changed target language word invalidates just that word.)
-* When a word that is aligned/selected changes in any way (the token changes). 
+* When a word that is aligned/selected changes in any way (the token changes), even if it technically does not affect the selection. 
   * If a token changes, the word is invalidated. 
     * Example: If an edit changes `give` to `gives`, the alignment/selection is invalidated. 
 * When words are added in the middle of a selection 
