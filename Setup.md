@@ -16,6 +16,7 @@ Install using whatever settings you would like, as long as you make sure to choo
 4. `npm run load-apps` will check out versioned submodule commit
 5. Compile and run the project by running `npm run start`
 
+
 # Mac
 These are the setup and contribution instructions for Mac OS users
 ## Dependencies
@@ -32,13 +33,7 @@ Or to save time, just the necessary [command line tools](https://developer.apple
 4. `npm run load-apps` will check out versioned submodule commit
 5. Compile and run the project by running `npm start`
 
-To make a MacOs install for translationCore app, do `npm run release-osx`.  When done the output will be in `npm release` folder.
-
-## Troubleshooting
-
-Since the above should work, that doesn't mean it always does. 
-
-1. If the command `npm run install-electron-forge` fails, then you may have to first do `npm install electron --unsafe-perm=true`.
+To make a MacOs install for translationCore app, do `npm run release-osx`.  When done, the output will be in `npm release` folder.
 
 
 # Linux
