@@ -19,7 +19,7 @@ Install using whatever settings you would like, as long as you make sure to choo
 # Mac
 These are the setup and contribution instructions for Mac OS users
 ## Dependencies
-**Git**: Download and install [X-Code](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)
+**Git**: To get full Download and install [X-Code](https://itunes.apple.com/us/app/xcode/id497799835?mt=12)
 Or to save time, just the necessary [command line tools](https://developer.apple.com/download/more/)
 
 **Node and NPM**: Download installer from [https://nodejs.org/download/release/v8.16.1/node-v8.16.1.pkg](https://nodejs.org/download/release/v8.16.1/node-v8.16.1.pkg). Right click on downloaded pkg file and select open.
@@ -32,6 +32,7 @@ Or to save time, just the necessary [command line tools](https://developer.apple
 4. `npm run load-apps` will check out versioned submodule commit
 5. Compile and run the project by running `npm start`
 
+To make a MacOs install for translationCore app, do `npm run release-osx`.  When done the output will be in `npm release` folder.
 
 ## Troubleshooting
 
