@@ -11,7 +11,7 @@ Install using whatever settings you would like, as long as you make sure to choo
 ## Project Setup
 
 1. Open a Windows Command Prompt wherever you would like to work on translationCore.
-2. Run the command `git clone https://github.com/unfoldingWord-dev/translationCore.git`, or you may clone your own fork.
+2. Run the command `git clone https://github.com/unfoldingWord/translationCore.git`, or you may clone your own fork.
 3. Change directories to the repository directory and run the command `npm ci` to install all required Nodejs modules.
 4. `npm run load-apps` will check out versioned submodule commit
 5. Compile and run the project by running `npm run start`
@@ -28,7 +28,7 @@ Or to save time, just the necessary [command line tools](https://developer.apple
 ## Project Setup
 
 1. Open a Terminal wherever you would like to work on `translationCore`.
-2. Run the command `git clone https://github.com/unfoldingWord-dev/translationCore.git`, or you may clone your own fork.
+2. Run the command `git clone https://github.com/unfoldingWord/translationCore.git`, or you may clone your own fork.
 3. Change directories to the repository directory and run the command `npm ci` to install all required Nodejs modules.
 4. `npm run load-apps` will check out versioned submodule commit
 5. Compile and run the project by running `npm start`
@@ -42,7 +42,7 @@ The following scripts worked on a Linux Mint 18.2 release.
 
     curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.4/install.sh | bash
     nvm install 8.16.1
-    git clone git@github.com:unfoldingWord-dev/translationCore.git
+    git clone git@github.com:unfoldingWord/translationCore.git
     cd translationCore
     npm i -g npm@6.4.1
     npm install
