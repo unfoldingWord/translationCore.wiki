@@ -41,7 +41,6 @@ To make a MacOs install for translationCore app, do `npm run release-osx`.  When
 The following scripts worked on a Linux Mint 18.2 release.
 
     curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.4/install.sh | bash
-    npm install node
     nvm install 8.16.1
     git clone git@github.com:unfoldingWord-dev/translationCore.git
     cd translationCore
