@@ -43,14 +43,15 @@ Type in terminal:
 
     curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.4/install.sh | bash
 
+
 Restart Terminal and type in commands:
 
     nvm install 8.16.1
     git clone git@github.com:unfoldingWord/translationCore.git
     cd translationCore
     npm i -g npm@6.4.1
-    npm install
     npm run load-apps
+    npm ci
 
 
 Then, run `npm test` to see if the tests pass, or run `npm run start` to get the app going.
