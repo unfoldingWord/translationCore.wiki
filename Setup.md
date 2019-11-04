@@ -47,7 +47,7 @@ Type in terminal:
 Restart Terminal and type in commands:
 
     nvm install 8.16.1
-    git clone git@github.com:unfoldingWord/translationCore.git
+    git clone https://github.com/unfoldingWord/translationCore.git
     cd translationCore
     npm i -g npm@6.4.1
     npm run load-apps
